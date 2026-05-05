@@ -1,0 +1,225 @@
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-dark);
+    background-image:
+        radial-gradient(circle at 15% 50%, rgba(230, 57, 70, 0.15), transparent 25%),
+        radial-gradient(circle at 85% 30%, rgba(230, 57, 70, 0.1), transparent 25%);
+    overflow: hidden;
+    padding-bottom: 2rem;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background:
+        linear-gradient(to bottom, rgba(10, 10, 10, 0.4) 0%, var(--bg-dark) 100%);
+    pointer-events: none;
+}
+
+.hero-nav {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.brand-icon {
+    font-size: 2rem;
+    color: var(--accent-red);
+}
+
+.brand h1 {
+    font-size: 1.8rem;
+    letter-spacing: -0.5px;
+    text-transform: uppercase;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    font-weight: 500;
+}
+
+.nav-links a:not(.btn-secondary) {
+    transition: var(--transition-fast);
+}
+
+.nav-links a:not(.btn-secondary):hover {
+    color: var(--accent-red);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-headline {
+    font-size: clamp(3rem, 5vw + 1rem, 5.5rem);
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+    text-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    letter-spacing: -1px;
+}
+
+.hero-subtext {
+    font-size: 1.25rem;
+    color: var(--text-muted);
+    max-width: 600px;
+    margin-bottom: 2rem;
+}
+
+.hero-cta {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 0.8rem;
+}
+
+.offer-hook {
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--text-main);
+    background: rgba(230, 57, 70, 0.15);
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    border: 1px solid rgba(230, 57, 70, 0.2);
+    margin-bottom: 3rem;
+    display: inline-block;
+}
+
+/* Trust Bar */
+.trust-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 1rem 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50px;
+    backdrop-filter: blur(10px);
+    margin-bottom: 1.5rem;
+}
+
+.trust-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.trust-icon {
+    font-size: 1.2rem;
+}
+
+.trust-text {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #fff;
+}
+
+.trust-bar .divider {
+    width: 1px;
+    height: 20px;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Google Reviews Block */
+.google-reviews-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    width: 100%;
+    max-width: 500px;
+}
+
+.google-stars {
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    margin-bottom: 0.2rem;
+}
+
+.google-subtext {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 1rem;
+    width: 100%;
+}
+
+.google-testimonials {
+    display: flex;
+    gap: 1rem;
+    width: 100%;
+    justify-content: center;
+}
+
+.g-review {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.85rem;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    flex: 1;
+}
+
+.g-name {
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 0.2rem;
+}
+
+.g-text {
+    color: var(--text-muted);
+    font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .trust-bar {
+        flex-wrap: wrap;
+        border-radius: 12px;
+        padding: 1rem;
+        gap: 1rem;
+    }
+
+    .trust-bar .divider {
+        display: none;
+    }
+
+    .google-testimonials {
+        flex-direction: column;
+    }
+}

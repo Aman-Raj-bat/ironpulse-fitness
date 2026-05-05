@@ -1,0 +1,107 @@
+.transformations-section {
+    background-color: var(--bg-dark);
+}
+
+.transformations-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.transformation-card {
+    background: var(--bg-card);
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+@media (min-width: 768px) {
+    .transformation-card {
+        flex-direction: row;
+    }
+}
+
+.transformation-images {
+    display: flex;
+    flex: 1.5;
+    position: relative;
+}
+
+.img-container {
+    flex: 1;
+    position: relative;
+    min-height: 250px;
+    display: flex;
+}
+
+.img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.img-container.before {
+    border-right: 4px solid var(--accent-red);
+}
+
+.img-label {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-family: var(--font-heading);
+    font-weight: 800;
+    letter-spacing: 1px;
+    font-size: 0.85rem;
+    z-index: 2;
+}
+
+.img-label.highlight {
+    background: var(--accent-red);
+    color: white;
+}
+
+.transformation-info {
+    flex: 1;
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.transformation-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.timeframe {
+    color: var(--accent-red);
+    font-size: 1rem;
+}
+
+.stats-badge {
+    display: inline-block;
+    background: rgba(230, 57, 70, 0.1);
+    color: var(--accent-red);
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+    align-self: flex-start;
+    border: 1px solid rgba(230, 57, 70, 0.3);
+}
+
+.transformation-info p {
+    color: var(--text-muted);
+    font-style: italic;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
