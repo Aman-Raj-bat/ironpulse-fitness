@@ -1,16 +1,115 @@
-# React + Vite
+# 💪 IronPulse Fitness
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ A **high-converting gym landing page** designed to increase memberships using modern UI, strong CTAs, and WhatsApp integration.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Live Demo
 
-## React Compiler
+👉 *Add your deployed link here (Vercel)*
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📸 Preview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🏋️ Hero Section
+
+![Hero](./screenshots/hero.png)
+
+### 💼 Services Section
+
+![Services](./screenshots/services.png)
+
+### 💸 Pricing Section
+
+![Pricing](./screenshots/pricing.png)
+
+### 📲 Contact & CTA
+
+![Contact](./screenshots/contact.png)
+
+---
+
+##  Features
+
+*  Premium dark UI (black + red theme)
+*  Conversion-focused design (CTA, urgency, trust bar)
+*  WhatsApp booking with prefilled message
+*  Pricing plans with highlighted "Most Popular"
+*  Realistic testimonials & transformation section
+*  Fully responsive (mobile-first)
+
+---
+
+## 🛠️ Tech Stack
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge\&logo=tailwind-css\&logoColor=38BDF8)
+![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)
+![CSS3](https://img.shields.io/badge/CSS3-0F172A?style=for-the-badge\&logo=css3\&logoColor=1572B6)
+
+---
+
+##  Key Highlights
+
+*  Built as a **freelance-ready project** (not just a demo)
+*  Designed for **real gym businesses (Kolkata context)**
+*  Focused on **conversion, not just UI**
+*  Integrated **WhatsApp lead funnel**
+
+---
+
+## 📁 Project Structure
+
+```bash
+src/
+ ├── components/
+ │    ├── Hero.jsx
+ │    ├── Services.jsx
+ │    ├── Transformations.jsx
+ │    ├── Pricing.jsx
+ │    ├── Testimonials.jsx
+ │    ├── Contact.jsx
+ │
+ ├── App.jsx
+ ├── main.jsx
+ └── index.css
+```
+
+---
+
+## 🚀 Getting Started
+
+```bash
+# Clone the repo
+git clone https://github.com/YOUR_USERNAME/ironpulse-fitness.git
+
+# Navigate to project
+cd ironpulse-fitness-landing-page
+
+# Install dependencies
+npm install
+
+# Run locally
+npm run dev
+```
+
+---
+
+##  Use Case
+
+This project is built to:
+
+- Help gyms **increase memberships**
+- Showcase **freelancing capabilities**
+- Serve as a **client-ready template**
+
+---
+
+## 📩 Contact
+
+Open for freelance work & collaborations 🤝
+Feel free to connect!
+
+---
