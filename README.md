@@ -4,27 +4,27 @@
 
 ---
 
-## 🌐 Live Demo
+##  Live Demo
 
-👉 *Add your deployed link here (Vercel)*
+ *https://ironpulse-fitness-roan.vercel.app/*
 
 ---
 
 ## 📸 Preview
 
-### 🏋️ Hero Section
+### Hero Section
 
 ![Hero](./screenshots/hero.png)
 
-### 💼 Services Section
+### Services Section
 
 ![Services](./screenshots/services.png)
 
-### 💸 Pricing Section
+### Pricing Section
 
 ![Pricing](./screenshots/pricing.png)
 
-### 📲 Contact & CTA
+### Contact & CTA
 
 ![Contact](./screenshots/contact.png)
 
